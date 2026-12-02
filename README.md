@@ -15,7 +15,7 @@
 </p>
 
 
-For high-accuracy stereo matching, we have released **Stereo Geometry Transformer (SGT)** ([code](https://github.com/TomTomTommi/SGT)).
+**News** : For high-accuracy stereo matching, we have released **Stereo Geometry Transformer (SGT)** ([code](https://github.com/TomTomTommi/SGT)).
 
 ## Overview
 **Lite Any Stereo** is a series of efficient zero-shot stereo matching models for practical deployment. This repository contains the public evaluation and inference code for **LAS1** and **LAS2**.
